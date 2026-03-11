@@ -1,0 +1,92 @@
+body{
+    background: linear-gradient(20deg, red, orange, yellow, green, blue, indigo, violet, red);
+}
+
+.Titulo{
+    color: white;
+    font-size: 60px;
+}
+.descricaoh{
+    color: white;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.historiat{
+    color: white;
+    font-size: 60px;
+}
+
+.drogas1{
+    color: white;
+    font-size: 60px;
+}
+
+.pdrogas{
+    color: white;
+    font-size: 30px;
+}
+
+.sexu{
+    color: white;
+    font-size: 60px;
+}
+
+.sexu2{
+    color: white;
+    font-size: 30px;
+}
+
+.fetiche{
+    color: white;
+    font-size: 60px;
+}
+.fetiche2{
+    color: white;
+    font-size: 30px;
+}
+.imagem1{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.gif{
+    display: block;
+    margin: 0 auto;
+}
+
+.ryan{
+     display: block;
+    margin: 0 auto;
+}
+
+.depois{
+    color: white;
+    font-size: 60px;
+}
+
+.antes{
+    color: white;
+    font-size: 60px;
+}
+
+.gorda{
+    display: block; 
+    margin: 0 auto;
+}
+
+.bebe{
+    display: block;
+    margin: 0 auto;
+}
+
+.tbebe{
+    color: white;
+    font-size: 60px;
+}
+
+.mdrogas{
+    display: block;
+    margin: 0 auto;
+}
